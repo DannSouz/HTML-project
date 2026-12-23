@@ -1,10 +1,10 @@
-# 🌐 HTML Portfolio Project ₊˚⊹♡
-
 <div align="center">
 
-🌸 Portfólio estático desenvolvido em **HTML puro** durante o curso *Full-Stack Web Development Bootcamp*
+# ₊˚⊹♡ HTML Portfolio Project ♡⊹˚₊
 
-✨ praticando estruturação semântica de páginas web como base técnica complementar à minha jornada em **Quality Assurance (QA)** ♡
+🌸 **Portfólio Estático em HTML5 • Full-Stack Web Development Bootcamp** 🌸
+
+🌷 estruturação semântica de páginas web e publicação no GitHub Pages 🌷
 
 <br>
 
@@ -16,29 +16,34 @@
 
 ---
 
-## 💗 Sobre este projeto
+## 🌸 Sobre este projeto
 
 Este repositório reúne um portfólio simples construído exclusivamente com **HTML5** e publicado via **GitHub Pages**, como exercício inicial de desenvolvimento web.
 
 Para minha atuação em **Quality Assurance (QA)**, compreender a estrutura de páginas HTML, links, imagens e navegação ajuda diretamente na inspeção de elementos e nos testes de aplicações web.
 
-> 🧪 Para projetos focados em Testes de Software, veja também o meu **[QA Portfolio](https://github.com/DannSouz/QA-portfolio)**.
+> Para projetos focados em Testes de Software, veja também o meu **[QA Portfolio](https://github.com/DannSouz/QA-portfolio)**.
 
 ---
 
-## 📄 Páginas incluídas
+## ୨୧ Páginas incluídas
 
 | Página | Arquivo | Descrição |
-|---|---|---|
+| :--- | :--- | :--- |
 | **Home (Portfólio)** | [`index.html`](./index.html) | Página inicial reunindo os projetos e links de navegação |
-| **Movie Ranking Project** | [`public/movie-ranking.html`](./public/movie-ranking.html) | Página de exercício com lista e estruturação de títulos/parágrafos |
+| **Movie Ranking Project** | [`public/movie-ranking.html`](./public/movie-ranking.html) | Página de exercício com lista e estruturação de títulos e parágrafos |
 | **Birthday Invite Project** | [`public/birthday-invite.html`](./public/birthday-invite.html) | Página de convite praticando listas, imagens e links externos |
 | **About Me** | [`public/about.html`](./public/about.html) | Página de apresentação vinculada à home |
 | **Contact Me** | [`public/contact.html`](./public/contact.html) | Página fictícia de contato para prática de navegação |
 
 ---
 
-## 🛠️ Tecnologias & Conceitos
+## ✧ Tecnologias e conceitos praticados
+
+- Estrutura básica de documentos HTML (`<!DOCTYPE html>`, `<head>`, `<body>`)
+- Hierarquia de cabeçalhos, parágrafos, linhas divisórias e listas
+- Inserção de imagens com caminhos relativos (`./assets/images/`)
+- Navegação entre múltiplas páginas estáticas (`./public/`) e publicação no GitHub Pages
 
 <div align="center">
 
@@ -47,19 +52,16 @@ Para minha atuação em **Quality Assurance (QA)**, compreender a estrutura de p
 
 </div>
 
-- Estrutura básica de documentos HTML (`<!DOCTYPE html>`, `<head>`, `<body>`)
-- Hierarquia de cabeçalhos, parágrafos, linhas divisórias e listas
-- Inserção de imagens com caminhos relativos (`./assets/images/`)
-- Navegação entre múltiplas páginas estáticas (`./public/`) e publicação no GitHub Pages
-
 ---
 
 <div align="center">
 
 ˚₊‧꒰ა 🎀 ໒꒱ ‧₊˚
 
-**estruturando • aprendendo • evoluindo**
+💗 estruturando • aprendendo • evoluindo 💗
 
-🌐 um projeto de cada vez ♡
+🌷 por [Danna Souza](https://github.com/DannSouz) 🌷
+
+⋆｡‧˚ʚ♡ɞ˚‧｡⋆
 
 </div>
