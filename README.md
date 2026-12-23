@@ -58,8 +58,6 @@ Para minha atuação em **Quality Assurance (QA)**, compreender a estrutura de p
 
 ˚₊‧꒰ა 🎀 ໒꒱ ‧₊˚
 
-💗 estruturando • aprendendo • evoluindo 💗
-
 🌷 por [Danna Souza](https://github.com/DannSouz) 🌷
 
 ⋆｡‧˚ʚ♡ɞ˚‧｡⋆
