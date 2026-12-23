@@ -2,7 +2,7 @@
 
 # ₊˚⊹♡ HTML Portfolio Project ♡⊹˚₊
 
-🌸 **Portfólio Estático em HTML5 • Full-Stack Web Development Bootcamp** 🌸
+🌸 **Portfólio Estático em HTML5** 🌸
 
 🌷 estruturação semântica de páginas web e publicação no GitHub Pages 🌷
 
